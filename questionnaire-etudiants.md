@@ -8,7 +8,8 @@
 - Nom et prénom : RABEHI Manal
 - Adresse e-mail (université) : manal.rabehi@etu.univ-tlse2.fr
 - Année : [ x ] M1    [ ] M2
-- Groupe de TD (si connu) : 
+- Groupe de TD (si connu) :
+Présente au cours du 11 décembre à 14h
 
 ## 2. Parcours
 
